@@ -1,8 +1,6 @@
 import 'package:adv_basics/data/questions.dart';
 import 'package:flutter/material.dart';
 import 'package:adv_basics/questions_summary.dart';
-import 'package:adv_basics/quiz_screen.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 class ResultsScreen extends StatelessWidget {
   const ResultsScreen({
