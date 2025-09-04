@@ -14,6 +14,7 @@ class ResultsScreen extends StatelessWidget {
 
   List<Map<String, Object>> getSummary() {
     final List<Map<String, Object>> summary = [];
+    final List<Map<String, Object>> summary2 = [];
 
     for (var i = 0; i < chosenAnswers.length; i++) {
       summary.add({
